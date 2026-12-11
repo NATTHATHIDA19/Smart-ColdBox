@@ -44,7 +44,7 @@
 
 ## **ภาพรวมการทำงานของระบบ (Block Diagram)**
 
-**ESP32 DevKit V1**
+**ESP32 Development Board (38-Pin)**
 
 Main Controller + FreeRTOS
 
@@ -71,7 +71,7 @@ GPS Map · Temperature · Access History · System Status
 การทำงานจะไม่ใช่การรอให้ GPS เสร็จก่อน แล้วจึงอ่านอุณหภูมิ แต่ละ Task จะทำงานแยกกันตามช่วงเวลาที่กำหนด โดยสื่อสารข้อมูลผ่าน Queue และ Event Group
 
 ## **รายการอุปกรณ์ทั้งหมด (Hardware)**
-**1. ESP32 DevKit V1**
+**1. ESP32 Development Board (38-Pin)**
 อุปกรณ์หลัก
 - จำนวน 1 บอร์ด
 - ควบคุมอุปกรณ์ทั้งหมด
